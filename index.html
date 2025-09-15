@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD de Clientes - Aula 3</title>
+  </head>
+  <body>
+    <h1>Sistema de Clientes</h1>
+    <p>Aula 3 --Node.js + Express + SQL Server</p>
+
+    <hr />
+
+    <h2>1. Listar Clientes (GET)</h2>
+    <button onclick="listarClientes()">Buscar Todos os Clientes</button>
+    <pre id="resultado-get"></pre>
+
+    <hr />
+
+    <h2>2. Criar Cliente (POST)</h2>
+    <input type="text" id="nome-post" placeholder="Nome do cliente" />
+    <button onclick="criarCliente()">Criar Cliente</button>
+    <pre id="resultado-post"></pre>
+
+    <hr />
+
+    <h2>3. Atualizar Cliente (PUT)</h2>
+    <input type="number" id="id-put" placeholder="ID" />
+    <input type="text" id="nome-put" placeholder="Novo nome" />
+    <button onclick="atualizarCliente()">Atualizar Cliente</button>
+    <pre id="resultado-put"></pre>
+
+    <hr />
+
+    <h2>4. Deletar Cliente (DELETE)</h2>
+    <input type="number" id="id-delete" placeholder="ID" />
+    <button onclick="deletarCliente()">Deletar Cliente</button>
+    <pre id="resultado-delete"></pre>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
